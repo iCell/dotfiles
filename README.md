@@ -10,7 +10,6 @@ My personal dotfiles for macOS, managed with [GNU Stow](https://www.gnu.org/soft
   - [zsh-shift-select](https://github.com/jirutka/zsh-shift-select)
   - Custom Shift+Cmd+Arrow key bindings for line selection
   - Per-machine additions in `~/.config/zsh/local.zsh` (see [Machine-local shell config](#machine-local-shell-config))
-- **Herdr** — Terminal workspace manager for AI coding agents. Both profiles install the desktop app (`herdr-app` cask, in `Brewfile.common`). Only `settings.json` (zoom, sounds, fonts, theme) and `keys.json` (keybindings) are synced; the app writes through the symlinks, so a change made in the app shows up here as a diff to commit. Everything else in `~/.config/herdr-app` is rewritten by the app on start or is per-machine state (window position, open spaces, sockets) and stays local. Custom layouts, themes or mods can be added to the package later.
 - **Claude Code** — Personal profile only: user settings and command permissions. Work Macs keep their own `~/.claude/settings.json` outside the repo (`setup.sh work` turns a leftover link into a local copy). Claude Code writes to this file itself (model, effort, `/config` toggles), so those changes show up here as diffs to commit. Homebrew metadata updates are allowed without repeated prompts across projects.
 - **iTerm2** — Work terminal profile support. iTerm2 itself is installed through company Self Service and is not managed by Homebrew.
 
@@ -107,11 +106,6 @@ have `local.zsh` be a symlink into that checkout.
 ├── claude/
 │   └── .claude/
 │       └── settings.json
-├── herdr-app/
-│   └── .config/
-│       └── herdr-app/
-│           ├── settings.json
-│           └── keys.json
 ├── iterm2/           # Optional iTerm2 stow package for work machines
 └── zsh/              # Shared shell config; per-machine bits live in
     ├── .zshrc        # ~/.config/zsh/local.zsh, outside this repo

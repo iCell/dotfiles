@@ -5,14 +5,6 @@
 *~
 *.bak
 
-# Only the hand-owned Herdr app config is tracked. setup.sh stows with
-# --no-folding, so the app's runtime files never land here; this is a safety
-# net for anyone who stows herdr-app by hand. Un-ignore custom layouts, themes
-# or mods here when adding them.
-herdr-app/.config/herdr-app/*
-!herdr-app/.config/herdr-app/settings.json
-!herdr-app/.config/herdr-app/keys.json
-
 # Machine-local shell config lives in ~/.config/zsh/local.zsh and is never
 # tracked (see "Machine-local shell config" in the README). This keeps it out
 # even if it ends up inside the zsh package.
