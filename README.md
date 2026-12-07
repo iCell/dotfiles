@@ -104,7 +104,8 @@ have `local.zsh` be a symlink into that checkout.
 ├── README.md
 ├── .gitignore
 ├── claude/
-│   └── .claude/
+│   └── .claude/      # Personal profile only
+│       ├── CLAUDE.md
 │       └── settings.json
 ├── iterm2/           # Optional iTerm2 stow package for work machines
 └── zsh/              # Shared shell config; per-machine bits live in
