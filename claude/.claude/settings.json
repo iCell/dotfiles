@@ -31,6 +31,10 @@
       "effortLevel": "high"
     }
   },
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh"
+  },
   "tui": "fullscreen",
   "theme": "dark",
   "agentPushNotifEnabled": true

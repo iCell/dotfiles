@@ -106,7 +106,8 @@ have `local.zsh` be a symlink into that checkout.
 ├── claude/
 │   └── .claude/      # Personal profile only
 │       ├── CLAUDE.md
-│       └── settings.json
+│       ├── settings.json
+│       └── statusline.sh   # Status line: model · effort · context usage
 ├── iterm2/           # Optional iTerm2 stow package for work machines
 └── zsh/              # Shared shell config; per-machine bits live in
     ├── .zshrc        # ~/.config/zsh/local.zsh, outside this repo
