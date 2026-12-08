@@ -13,7 +13,7 @@ When running as Fable: you plan, dispatch, and verify. Subagents implement.
 
 # Installing Software
 
-Never install new software on this machine without my approval. This covers apps, CLI tools, Homebrew formulae and casks, and globally installed packages (`npm -g`, `pip`, `cargo install`, and the like).
+Never install new software on this machine without my approval. This covers anything installed machine-wide or user-wide: apps, CLI tools, language toolchains, Homebrew formulae and casks, and globally installed packages (`npm -g`, `pip` outside a virtual environment, `cargo install`, `go install`, and the like).
 
 Before installing anything, tell me:
 
@@ -21,3 +21,9 @@ Before installing anything, tell me:
 - How you plan to install it (the exact command or method)
 
 Then wait for my explicit approval before running it.
+
+This rule does not cover project dependencies: libraries added to a project's own manifest and lockfile (`go.mod`, `package.json`, `pyproject.toml`, `Cargo.toml`). Add those without asking when the task needs it, and list what you added in your report.
+
+# When Rules Conflict
+
+Never work around a rule silently. If one rule or a blocked action stops you from following another instruction, tell me which two things conflict and what you recommend before choosing a design that avoids one of them.
